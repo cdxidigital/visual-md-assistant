@@ -5,8 +5,8 @@ import poolMosaic from "@/assets/pool-mosaic.jpg";
 const services = [
   {
     image: poolTiling,
-    price: "FROM $80/m²",
-    subtitle: "New Installations",
+    price: "FREE QUOTE",
+    subtitle: "Resurfacing & Tiling",
     title: "Pool Tiling",
     description: "Premium tile installations for new pool builds — from classic porcelain to hand-cut Italian mosaics. Every tile placed with millimetre precision.",
   },
