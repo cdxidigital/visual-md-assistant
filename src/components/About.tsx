@@ -1,5 +1,5 @@
 const stats = [
-  { value: "20+", label: "Years of Mastery" },
+  { value: "25+", label: "Years Experience" },
   { value: "500+", label: "Pools Completed" },
   { value: "98%", label: "Client Satisfaction" },
   { value: "4.9★", label: "Google Rating" },
@@ -10,13 +10,16 @@ const About = () => {
     <section id="about" className="py-24 md:py-32 bg-card">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto text-center mb-16">
-          <p className="section-label mb-4">About Primo Pools</p>
+          <p className="section-label mb-4">About Primo Group</p>
           <h2 className="section-title mb-6">Where Precision Meets Water</h2>
           <p className="text-muted-foreground text-lg leading-relaxed">
-            Primo Pools has been Perth's most trusted pool tiling and stone finishing specialist since 2004. We combine traditional European craftsmanship with the finest materials sourced globally — Turkish travertine, Italian glass mosaic, Spanish porcelain, and hand-cut marble — to create pools that are truly timeless.
+            At Primo Group, we specialise in transforming backyards into beautiful outdoor retreats. With over 25 years of industry experience, our team has built a reputation for delivering high-quality pool renovations that combine craftsmanship, style, and long-lasting durability.
           </p>
           <p className="text-muted-foreground text-lg leading-relaxed mt-4">
-            Every project is personally overseen by our master tilers, ensuring millimetre-perfect alignment, flawless grout work, and surfaces built to withstand Perth's climate for decades.
+            Whether your pool needs a modern upgrade, a full restoration, or a fresh new aesthetic, we work closely with you to bring your vision to life. From resurfacing and tiling to complete pool transformations, every project is handled with precision, attention to detail, and a commitment to excellence.
+          </p>
+          <p className="text-muted-foreground text-lg leading-relaxed mt-4 italic text-foreground/70">
+            Our mission is simple: create stunning pools that enhance the way you relax, entertain, and enjoy your home.
           </p>
         </div>
 

@@ -5,21 +5,21 @@ import poolMosaic from "@/assets/pool-mosaic.jpg";
 const services = [
   {
     image: poolTiling,
-    price: "FROM $80/m²",
-    subtitle: "New Installations",
+    price: "FREE QUOTE",
+    subtitle: "Resurfacing & Tiling",
     title: "Pool Tiling",
     description: "Premium tile installations for new pool builds — from classic porcelain to hand-cut Italian mosaics. Every tile placed with millimetre precision.",
   },
   {
     image: poolReno,
-    price: "FROM $65/m²",
+    price: "FREE QUOTE",
     subtitle: "Retiling & Resurfacing",
     title: "Pool Renovation",
     description: "Breathe new life into tired pools. We remove, resurface, and retile existing pools — transforming dated surfaces into modern masterpieces.",
   },
   {
     image: poolMosaic,
-    price: "BESPOKE PRICING",
+    price: "FREE QUOTE",
     subtitle: "Feature Art & Waterline",
     title: "Luxury Mosaics",
     description: "Custom mosaic art, feature walls, and precision waterline tile bands that transform pools into works of art. Bespoke designs for discerning clients.",

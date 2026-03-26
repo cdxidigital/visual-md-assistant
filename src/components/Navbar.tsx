@@ -7,7 +7,7 @@ const Navbar = () => {
 
   const links = [
     { label: "WORK", href: "#portfolio" },
-    { label: "MATERIALS", href: "#services" },
+    { label: "COLOURS", href: "#colours" },
     { label: "PROCESS", href: "#process" },
     { label: "CONTACT", href: "#contact" },
   ];
@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div className="container mx-auto flex items-center justify-between h-16 px-6">
         <a href="#">
-          <img src={logo} alt="Primo Pools" className="h-10" />
+          <img src={logo} alt="Primo Group" className="h-10" />
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -30,10 +30,10 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="#contact"
+            href="tel:1300002723"
             className="px-5 py-2 text-xs font-semibold tracking-[0.1em] bg-primary text-primary-foreground rounded-sm hover:bg-gold-light transition-colors"
           >
-            REQUEST CONSULTATION
+            📞 1300 002 723
           </a>
         </div>
 
@@ -55,11 +55,11 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="#contact"
+            href="tel:1300002723"
             onClick={() => setIsOpen(false)}
             className="block px-5 py-2 text-center text-xs font-semibold tracking-[0.1em] bg-primary text-primary-foreground rounded-sm"
           >
-            REQUEST CONSULTATION
+            📞 1300 002 723
           </a>
         </div>
       )}
